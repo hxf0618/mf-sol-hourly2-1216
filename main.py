@@ -39,7 +39,10 @@ MAX_LONG_DROP = -0.10    # trend filter: 36-bar return no worse than -10%
 MAX_RECENT_DROP = -0.025  # not still falling: 3-bar return above -2.5%
 EXIT_ABOVE_SMA = 1.005   # sell once close is 0.5% above the average
 STOP_FROM_COST = 0.94    # sell if worth <= 94% of cost
-MAX_HOLD_BARS = 36       # time stop
+MAX_HOLD_BARS = 30       # time stop
+# Revision: dev replay's late bounces mostly completed by bar 24;
+# holding to 36 tied up capital in dead positions, so the time
+# stop now frees it sooner for the next dip.
 LATE_CORE = {"WETH": 0.10, "SOL": 0.10}
 LATE_FROM_BAR = 42
 CHURN_BAND = 0.02        # ignore target gaps smaller than 2% of equity
